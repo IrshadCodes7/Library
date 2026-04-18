@@ -1,7 +1,8 @@
 document.addEventListener('DOMContentLoaded',()=>{
     //Grab items
-    const addBtn = document.getElementById('addBtn');
+    const addBtn = document.getElementById('add_btn');
     const submitBtn = document.getElementById('submitBtn');
+    const showForm = document.getElementById('show_form')
     //Stores books of the library
     let myLibrary = [];
     //Book constructor
@@ -17,7 +18,9 @@ document.addEventListener('DOMContentLoaded',()=>{
         myLibrary.push(book);
     }
 
-
+    addBtn.addEventListener('click',(e)=>{
+        showForm.showModal();
+    })
 
 
 })
