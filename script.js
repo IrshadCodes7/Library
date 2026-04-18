@@ -24,7 +24,19 @@ document.addEventListener('DOMContentLoaded',()=>{
 
     form.addEventListener('submit',(e)=>{
         e.preventDefault(); //prevents page reload
-        console.log(e.target);
-        console.log("Hello")
+        //Grab each user input
+        const title = document.getElementById('title').value.trim();
+        const author = document.getElementById('author').value.trim();
+        const pages = document.getElementById('pages').value.trim();
+        const gener = document.getElementById('genre').value.trim();
+
+        //create new book for the given user input
+        const book = new Book(title,author,pages,gener);
+        //new book added to the myLibrary
+        addBook(book);
+        // console.log(myLibrary);
+        //Reset form Close dialog
+        form.reset();
+        showForm.close();
     })
 })
