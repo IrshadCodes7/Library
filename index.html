@@ -1,36 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Library</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <h1>Library</h1>
-    <button id = 'add_btn'>Add Book</button>
+    <button id='add_btn'>Add Book</button>
 
-    <form action="" class="hidden">
-        <label for="title">Title : </label>
-        <input type="text"><br>
+    <dialog id="show_form">
+        <form action="">
+            <label for="title">Title : </label>
+            <input type="text"><br>
 
-        <label for="author">Author : </label>
-        <input type="text"><br>
+            <label for="author">Author : </label>
+            <input type="text"><br>
 
-        <label for="pages">Pages : </label>
-        <input type="number"><br>
+            <label for="pages">Pages : </label>
+            <input type="number"><br>
 
-        <label for="genre">Genre:</label>
-        <select>
-            <option value="fiction">Fiction</option>
-            <option value="non-fiction">Non-fiction</option>
-        </select><br>
-        
-        <input type="submit" value="submit">
-    </form>
+            <label for="genre">Genre:</label>
+            <select>
+                <option value="fiction">Fiction</option>
+                <option value="non-fiction">Non-fiction</option>
+            </select><br>
 
-    <ul id = 'books_container'>
+            <input type="submit" value="submit">
+        </form>
+
+    </dialog>
+
+    <ul id='books_container'>
+        <li>book1</li>
+        <li>book2</li>
+        <li>book3</li>
     </ul>
     <script src="script.js"></script>
 </body>
+
 </html>
