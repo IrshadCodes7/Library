@@ -15,42 +15,76 @@ form{
     justify-content: center;
 }
 
-#books_container { 
+#books_container {
     display: flex;
-    flex-wrap:wrap;
-    gap:4em 2em;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    padding: 1rem;
 }
 
-#books_container li{
-    background-color: rgb(5, 177, 177);
-    list-style: none;   
-    border: 3px solid rgb(13, 247, 215);
+#books_container li {
+    width: min(320px, 100%);
+    max-width: 340px;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #12c2e9 0%, #c471ed 50%, #f64f59 100%);
+    list-style: none;
+    border-radius: 1.25rem;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.24);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    color: #ffffff;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-#add_btn{
-  height:3em;
-  width:7em;
-  background-color:rgb(236, 173, 77);
+#books_container li:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 60px rgba(0, 0, 0, 0.28);
+}
+
+#books_container h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.5rem;
+    letter-spacing: 0.02em;
+}
+
+#books_container h4 {
+    margin: 0 0 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    opacity: 0.9;
+}
+
+#books_container p {
+    margin: 0;
+    line-height: 1.6;
+    text-align: center;
+}
+
+#add_btn {
+  height: 3em;
+  width: 7em;
+  background-color: rgb(236, 173, 77);
   border: 2px solid rgb(121, 241, 241);
   border-radius: 5%;
 }
 #add_btn:hover {
   cursor: pointer;
-  background-color:rgb(150, 100, 5);
+  background-color: rgb(150, 100, 5);
 }
 
-#remove_btn{
-  height:3em;
-  width:7em;
-  background-color:rgb(236, 77, 77);
+#remove_btn {
+  margin-top: 1rem;
+  padding: 0.75rem 1.25rem;
+  background-color: rgb(236, 77, 77);
   border: 2px solid rgb(177, 121, 241);
-  border-radius: 5%;
+  border-radius: 0.75rem;
+  color: #fff;
+  font-weight: 600;
 }
 #remove_btn:hover {
   cursor: pointer;
-  background-color:rgb(150, 5, 5);
+  background-color: rgb(150, 5, 5);
 }
