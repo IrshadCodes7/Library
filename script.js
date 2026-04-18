@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded',()=>{
     //Grab items
     const addBtn = document.getElementById('add_btn');
-    const submitBtn = document.getElementById('submitBtn');
+    const form = document.querySelector('form');
     const showForm = document.getElementById('show_form')
     //Stores books of the library
     let myLibrary = [];
@@ -22,5 +22,9 @@ document.addEventListener('DOMContentLoaded',()=>{
         showForm.showModal();
     })
 
-
+    form.addEventListener('submit',(e)=>{
+        e.preventDefault(); //prevents page reload
+        console.log(e.target);
+        console.log("Hello")
+    })
 })
