@@ -1,0 +1,41 @@
+body {
+    background-color: rgb(35, 22, 43);
+    color:white;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#books_container { 
+    display: flex;
+    flex-wrap:wrap;
+    gap:4em 2em;
+}
+
+#books_container li{
+    list-style: none;
+    border: 3px solid rgb(13, 247, 215);
+    width: 15em;
+    height: 10em;
+}
+
+#add_btn {
+  height:3em;
+  width:7em;
+  background-color:rgb(236, 173, 77);
+  border: 2px solid rgb(121, 241, 241);
+  border-radius: 5%;
+}
+#add_btn:hover {
+  cursor: pointer;
+  background-color:rgb(150, 100, 5);
+}
