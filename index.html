@@ -10,26 +10,26 @@
 
 <body>
     <h1>Library</h1>
-    <button id='add_btn'>Add Book</button>
+    <button id='add_btn' onclick="document.getElementById('show_form').showModal()">Add Book</button>
 
     <dialog id="show_form">
         <form action="">
-            <label for="title">Title : </label>
+            <label for="title">Title</label>
             <input type="text"><br>
 
-            <label for="author">Author : </label>
+            <label for="author">Author</label>
             <input type="text"><br>
 
-            <label for="pages">Pages : </label>
+            <label for="pages">Pages</label>
             <input type="number"><br>
 
-            <label for="genre">Genre:</label>
+            <label for="genre">Genre</label>
             <select>
                 <option value="fiction">Fiction</option>
                 <option value="non-fiction">Non-fiction</option>
             </select><br>
 
-            <input type="submit" value="submit">
+            <input id = "submitBtn" type="submit" value="submit">
         </form>
 
     </dialog>
@@ -38,6 +38,7 @@
         <li>book1</li>
         <li>book2</li>
         <li>book3</li>
+        <li>book4</li>
     </ul>
     <script src="script.js"></script>
 </body>
