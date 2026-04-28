@@ -6,7 +6,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const bookContainer = document.getElementById('books_container');
     //Stores books of the library
     let myLibrary = JSON.parse(localStorage.getItem('library')) || [];
-    console.log(myLibrary);
     renderBooks();
     //Book constructor
     function Book(title, author, pages, gener, id) {
@@ -39,7 +38,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const book = new Book(title, author, pages, gener, id);
         //new book added to the myLibrary
         addBook(book);
-        console.log(myLibrary);
         //Reset form Close dialog
         form.reset();
         showForm.close();
