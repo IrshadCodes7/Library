@@ -13,23 +13,40 @@
     <button id='add_btn'>Add Book</button>
 
     <dialog id="show_form">
-        <form action="">
-            <label for="title">Title</label>
-            <input type="text" id = 'title' required><br>
+        <form action="" novalidate>
+            <label for="title">
+                <span>Title</span>
+                <input type="text" id='title' minlength="3" maxlength="50" required>
 
-            <label for="author">Author</label>
-            <input type="text" id = 'author' required><br>
+                <span class="error" aria-live="polite"></span>
+            </label>
 
-            <label for="pages">Pages</label>
-            <input type="number" id = 'pages' min = 1 required><br>
+            <label for="author">
+                <span>Author</span>
+                <input type="text" id='author' minlength="3" maxlength="50"pattern="[A-Za-z\s'\-]+" required>
 
-            <label for="genre">Genre</label>
-            <select id = 'genre' required>
-                <option value="fiction">Fiction</option>
-                <option value="non-fiction">Non-fiction</option>
-            </select><br>
+                <span class="error" aria-live="polite"></span>
+            </label>
 
-            <input type="submit" value="submit">
+
+            <label for="pages">
+                <span>Pages</span>
+                <input type="number" id='pages' min=1 required>
+
+                <span class="error" aria-live="polite"></span>
+            </label>
+
+
+            <label for="genre">
+                <span>Genre</span>
+                <select id='genre' required>
+                    <option value="fiction">Fiction</option>
+                    <option value="non-fiction">Non-fiction</option>
+
+                </select>
+            </label>
+
+            <button type="submit">submit</button>
         </form>
 
     </dialog>
